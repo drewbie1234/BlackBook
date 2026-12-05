@@ -8,7 +8,30 @@
 
 > **Prototype.** Black Book is a working prototype for Android. Back up before updating. This guide matches **v2.39.4**.
 
-![Home](docs/img/home.png) ![Parts](docs/img/parts.png) ![Shift](docs/img/shift.png) ![Arcade](docs/img/arcade-cards.png)
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="250" alt="Home"><br><sub>Home</sub></td>
+    <td align="center"><img src="docs/screenshots/assets.png" width="250" alt="Assets"><br><sub>Assets</sub></td>
+    <td align="center"><img src="docs/screenshots/assets-cell.png" width="250" alt="Inside a cell"><br><sub>Inside a cell</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/machine.png" width="250" alt="Machine"><br><sub>Machine</sub></td>
+    <td align="center"><img src="docs/screenshots/jobs.png" width="250" alt="Jobs"><br><sub>Jobs</sub></td>
+    <td align="center"><img src="docs/screenshots/job-steps.png" width="250" alt="Job with steps"><br><sub>Job with steps</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/parts.png" width="250" alt="Parts"><br><sub>Parts</sub></td>
+    <td align="center"><img src="docs/screenshots/shift.png" width="250" alt="Shift calendar"><br><sub>Shift calendar</sub></td>
+    <td align="center"><img src="docs/screenshots/team.png" width="250" alt="Team"><br><sub>Team</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/arcade.png" width="250" alt="Arcade"><br><sub>Arcade</sub></td>
+    <td align="center"><img src="docs/screenshots/reference.png" width="250" alt="Reference tables"><br><sub>Reference</sub></td>
+    <td align="center"><img src="docs/screenshots/calculators.png" width="250" alt="Calculators"><br><sub>Calculators</sub></td>
+  </tr>
+</table>
 
 ## Contents
 - [What Black Book is](#what-black-book-is)
