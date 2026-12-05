@@ -1,0 +1,118 @@
+[
+ {
+  "id": "vbelts",
+  "category": "Power transmission",
+  "title": "V-belt sections",
+  "columns": [
+   "Section",
+   "Top width (mm)",
+   "Height (mm)",
+   "Type"
+  ],
+  "rows": [
+   [
+    "Z",
+    "10",
+    "6",
+    "Classical"
+   ],
+   [
+    "A",
+    "13",
+    "8",
+    "Classical"
+   ],
+   [
+    "B",
+    "17",
+    "11",
+    "Classical"
+   ],
+   [
+    "C",
+    "22",
+    "14",
+    "Classical"
+   ],
+   [
+    "SPZ",
+    "10",
+    "8",
+    "Wedge"
+   ],
+   [
+    "SPA",
+    "13",
+    "10",
+    "Wedge"
+   ],
+   [
+    "SPB",
+    "16",
+    "13",
+    "Wedge"
+   ],
+   [
+    "SPC",
+    "22",
+    "18",
+    "Wedge"
+   ]
+  ],
+  "source": "ISO 4184 / BS 3790 nominal section sizes",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "chains",
+  "category": "Power transmission",
+  "title": "Roller chain (simplex)",
+  "columns": [
+   "ISO (BS)",
+   "ANSI",
+   "Pitch (mm)",
+   "Inner width (mm)",
+   "Roller dia (mm)"
+  ],
+  "rows": [
+   [
+    "06B",
+    "35 (approx.)",
+    "9.525",
+    "5.72",
+    "6.35"
+   ],
+   [
+    "08B",
+    "40 (approx.)",
+    "12.7",
+    "7.75",
+    "8.51"
+   ],
+   [
+    "10B",
+    "50 (approx.)",
+    "15.875",
+    "9.65",
+    "10.16"
+   ],
+   [
+    "12B",
+    "60 (approx.)",
+    "19.05",
+    "11.68",
+    "12.07"
+   ],
+   [
+    "16B",
+    "80 (approx.)",
+    "25.4",
+    "17.02",
+    "15.88"
+   ]
+  ],
+  "source": "ISO 606 B-series dimensions; ANSI sizes share pitch but differ in width/roller",
+  "indicative": false,
+  "notes": "BS (B) and ANSI (A) chains do not interchange."
+ }
+]

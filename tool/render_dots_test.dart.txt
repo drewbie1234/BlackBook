@@ -1,0 +1,27 @@
+import 'dart:io';
+import 'dart:ui' as ui;
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:fix_it/clock_dot.dart';
+
+void main() {
+  test('render dots', () async {
+    const sz = 120.0;
+    final shifts = [(.25, .75, const Color(0xFFFFB300)), (.75, 1.25, const Color(0xFF5C6BC0))]; // day 06-18, night 18-06
+    const times = [3 / 24, 9 / 24, 14 / 24, 21 / 24];
+    Directory('/tmp/dots').createSync(recursive: true);
+    for (var st = 0; st < 5; st++) {
+      for (var sh = 0; sh < 2; sh++) {
+        for (var ti = 0; ti < 4; ti++) {
+          final (a, b, col) = shifts[sh];
+          final rec = ui.PictureRecorder();
+          final cv = Canvas(rec);
+          ClockPainter(DayClock(times[ti], start: a, end: b, hasShift: true), col, st).paint(cv, const Size.square(sz));
+          final img = await rec.endRecording().toImage(sz.toInt(), sz.toInt());
+          final png = await img.toByteData(format: ui.ImageByteFormat.png);
+          File('/tmp/dots/s${st}_h${sh}_t$ti.png').writeAsBytesSync(png!.buffer.asUint8List());
+        }
+      }
+    }
+  });
+}

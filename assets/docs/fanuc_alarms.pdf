@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1366 >>
+stream
+BT /F1 22 Tf 50 780 Td (FANUC alarm list \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 1: SRVO-062 BZAL alarm: battery \(placeholder\)) Tj ET
+BT /F1 11 Tf 50 680 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (SRVO-068 DTERR alarm - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Replace pulse-coder batteries with power ON - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Master the robot after battery loss - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (SRVO-068 DTERR alarm - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Replace pulse-coder batteries with power ON - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Master the robot after battery loss - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (SRVO-068 DTERR alarm - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Replace pulse-coder batteries with power ON - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Master the robot after battery loss - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (SRVO-068 DTERR alarm - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 1 of 6) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1341 >>
+stream
+BT /F1 22 Tf 50 780 Td (FANUC alarm list \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 2: SRVO-068 DTERR alarm) Tj ET
+BT /F1 11 Tf 50 680 Td (SRVO-068 DTERR alarm - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Replace pulse-coder batteries with power ON - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Master the robot after battery loss - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (SRVO-068 DTERR alarm - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Replace pulse-coder batteries with power ON - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Master the robot after battery loss - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (SRVO-068 DTERR alarm - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Replace pulse-coder batteries with power ON - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Master the robot after battery loss - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (SRVO-068 DTERR alarm - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Replace pulse-coder batteries with power ON - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 2 of 6) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1379 >>
+stream
+BT /F1 22 Tf 50 780 Td (FANUC alarm list \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 3: Replace pulse-coder batteries with power ON) Tj ET
+BT /F1 11 Tf 50 680 Td (Replace pulse-coder batteries with power ON - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Master the robot after battery loss - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (SRVO-068 DTERR alarm - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Replace pulse-coder batteries with power ON - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Master the robot after battery loss - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (SRVO-068 DTERR alarm - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Replace pulse-coder batteries with power ON - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Master the robot after battery loss - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (SRVO-068 DTERR alarm - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Replace pulse-coder batteries with power ON - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Master the robot after battery loss - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 3 of 6) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1372 >>
+stream
+BT /F1 22 Tf 50 780 Td (FANUC alarm list \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 4: Master the robot after battery loss) Tj ET
+BT /F1 11 Tf 50 680 Td (Master the robot after battery loss - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (SRVO-068 DTERR alarm - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Replace pulse-coder batteries with power ON - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Master the robot after battery loss - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (SRVO-068 DTERR alarm - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Replace pulse-coder batteries with power ON - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Master the robot after battery loss - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (SRVO-068 DTERR alarm - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Replace pulse-coder batteries with power ON - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Master the robot after battery loss - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 4 of 6) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1366 >>
+stream
+BT /F1 22 Tf 50 780 Td (FANUC alarm list \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 5: SRVO-062 BZAL alarm: battery \(placeholder\)) Tj ET
+BT /F1 11 Tf 50 680 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (SRVO-068 DTERR alarm - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Replace pulse-coder batteries with power ON - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Master the robot after battery loss - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (SRVO-068 DTERR alarm - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Replace pulse-coder batteries with power ON - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Master the robot after battery loss - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (SRVO-068 DTERR alarm - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Replace pulse-coder batteries with power ON - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Master the robot after battery loss - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (SRVO-068 DTERR alarm - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 5 of 6) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 1341 >>
+stream
+BT /F1 22 Tf 50 780 Td (FANUC alarm list \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 6: SRVO-068 DTERR alarm) Tj ET
+BT /F1 11 Tf 50 680 Td (SRVO-068 DTERR alarm - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Replace pulse-coder batteries with power ON - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Master the robot after battery loss - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (SRVO-068 DTERR alarm - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Replace pulse-coder batteries with power ON - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Master the robot after battery loss - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (SRVO-068 DTERR alarm - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Replace pulse-coder batteries with power ON - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Master the robot after battery loss - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (SRVO-062 BZAL alarm: battery \(placeholder\) - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (SRVO-068 DTERR alarm - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Replace pulse-coder batteries with power ON - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 6 of 6) Tj ET
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000371 00000 n 
+0000001789 00000 n 
+0000001915 00000 n 
+0000003308 00000 n 
+0000003434 00000 n 
+0000004865 00000 n 
+0000004993 00000 n 
+0000006418 00000 n 
+0000006546 00000 n 
+0000007965 00000 n 
+0000008093 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+9487
+%%EOF

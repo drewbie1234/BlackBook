@@ -1,0 +1,208 @@
+[
+ {
+  "id": "units",
+  "category": "Units & maths",
+  "title": "Unit conversions",
+  "columns": [
+   "From",
+   "To",
+   "Multiply by"
+  ],
+  "rows": [
+   [
+    "in",
+    "mm",
+    "25.4"
+   ],
+   [
+    "ft",
+    "m",
+    "0.3048"
+   ],
+   [
+    "lb",
+    "kg",
+    "0.45359"
+   ],
+   [
+    "lbf",
+    "N",
+    "4.44822"
+   ],
+   [
+    "kgf",
+    "N",
+    "9.80665"
+   ],
+   [
+    "Nm",
+    "lbf·ft",
+    "0.73756"
+   ],
+   [
+    "Nm",
+    "lbf·in",
+    "8.8507"
+   ],
+   [
+    "kW",
+    "hp",
+    "1.34102"
+   ],
+   [
+    "hp",
+    "kW",
+    "0.7457"
+   ],
+   [
+    "bar",
+    "psi",
+    "14.5038"
+   ],
+   [
+    "l/min",
+    "US gal/min",
+    "0.26417"
+   ],
+   [
+    "l/min",
+    "UK gal/min",
+    "0.21997"
+   ],
+   [
+    "m³/h",
+    "l/min",
+    "16.6667"
+   ],
+   [
+    "kWh",
+    "MJ",
+    "3.6"
+   ],
+   [
+    "mm²",
+    "in²",
+    "0.00155"
+   ],
+   [
+    "litre",
+    "UK gallon",
+    "0.21997"
+   ],
+   [
+    "°C",
+    "°F",
+    "× 9/5 + 32"
+   ],
+   [
+    "°F",
+    "°C",
+    "(−32) × 5/9"
+   ],
+   [
+    "K",
+    "°C",
+    "− 273.15"
+   ]
+  ],
+  "source": "Exact or standard SI conversion factors (NIST SP 811)",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "geometry",
+  "category": "Units & maths",
+  "title": "Geometry formulas",
+  "columns": [
+   "Shape",
+   "Formula"
+  ],
+  "rows": [
+   [
+    "Circle area",
+    "A = π d² / 4"
+   ],
+   [
+    "Circumference",
+    "C = π d"
+   ],
+   [
+    "Cylinder volume",
+    "V = π d² h / 4"
+   ],
+   [
+    "Sphere volume",
+    "V = π d³ / 6"
+   ],
+   [
+    "Cone volume",
+    "V = π r² h / 3"
+   ],
+   [
+    "Rectangle / box",
+    "A = l × w; V = l × w × h"
+   ],
+   [
+    "Triangle area",
+    "A = ½ b h"
+   ],
+   [
+    "Hexagon AF → AC",
+    "AC = AF / cos 30° = 1.1547 AF"
+   ],
+   [
+    "Chord length",
+    "c = 2 r sin(θ/2)"
+   ],
+   [
+    "Bolt hole on PCD",
+    "x = r cos θ, y = r sin θ"
+   ],
+   [
+    "Taper (included angle)",
+    "tan(α/2) = (D − d) / (2 L)"
+   ],
+   [
+    "Sine bar",
+    "h = L sin θ"
+   ]
+  ],
+  "source": "Standard mathematics",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "trig",
+  "category": "Units & maths",
+  "title": "Right-angled triangle",
+  "columns": [
+   "Find",
+   "Formula"
+  ],
+  "rows": [
+   [
+    "sin θ",
+    "opposite / hypotenuse"
+   ],
+   [
+    "cos θ",
+    "adjacent / hypotenuse"
+   ],
+   [
+    "tan θ",
+    "opposite / adjacent"
+   ],
+   [
+    "Hypotenuse",
+    "√(a² + b²)"
+   ],
+   [
+    "Angle",
+    "θ = atan(opp / adj)"
+   ]
+  ],
+  "source": "Standard mathematics",
+  "indicative": false,
+  "notes": ""
+ }
+]

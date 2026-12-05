@@ -1,0 +1,18 @@
+{
+ "bsnes": {
+  "inputs": "748ae131769073e93764355c8a16266762fae6a17eb2bac791d431ed109b24b1",
+  "so": "fc323a8ca115a71b8f4f41b2d437ab76609625d275d9939aa84dc8f7ecdc3467"
+ },
+ "clownmdemu": {
+  "inputs": "39364cf9c4c4d71f6a15db0c7829036d70a791a08a927f93fcff8ec5b2fffe3f",
+  "so": "0b0bcdfc7cb18d72b71411904ec66d117e903d62a8cc59bcf3d0907d04bdcac8"
+ },
+ "mgba": {
+  "inputs": "5fbf9ae46ab8a58926a8698242f317735932e5610b6dc1a3f884a198a6e41f78",
+  "so": "d698ee1a48134d5142b62f4c409e2c0dfbe1ad5afe429c8fa4f8efa8a7a46873"
+ },
+ "pcsx_rearmed": {
+  "inputs": "2c19a3ebc04a2594f002c594d5ea184e0bde12a24d993ac9fa9208a6a27c6e5d",
+  "so": "9386701b25e52f84d254c1446a924d8b4902d2c7c5a7cd16fedb7d97e082a3b4"
+ }
+}

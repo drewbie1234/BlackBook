@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Black Book: every maintenance engineer's little black book">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Black Book">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Black Book (prototype)</title>
+  <link rel="manifest" href="manifest.json">
+  <script src='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/build/pdf.min.mjs' type='module'></script>
+  <script type='module'>
+    var { pdfjsLib } = globalThis;
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/build/pdf.worker.mjs';
+    var pdfRenderOptions = { cMapUrl: 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/cmaps/', cMapPacked: true };
+  </script>
+</head>
+<body style="margin:0;background:#0e0e0e">
+  <!-- v2.14 Black Book splash: shown until Flutter draws its first frame. ?holdsplash=1 keeps it (for screenshots). -->
+  <style>
+    #bb-splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      background:radial-gradient(120% 80% at 30% 15%,#1d1d1d 0%,#0e0e0e 55%,#090909 100%);z-index:9;transition:opacity .35s ease}
+    #bb-splash img{width:132px;height:132px;filter:drop-shadow(0 10px 24px rgba(255,179,0,.12))}
+    #bb-splash .w{margin-top:18px;font:900 30px/1 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;color:#f2f2f2;letter-spacing:-.4px}
+    #bb-splash .t{margin-top:10px;font:800 10px/1 Roboto,system-ui,sans-serif;color:#FFB300;letter-spacing:2.6px;display:flex;align-items:center;gap:8px}
+    #bb-splash .t:before{content:"";width:18px;height:1px;background:#FFB300;opacity:.8}
+    #bb-splash.gone{opacity:0;pointer-events:none}
+  </style>
+  <div id="bb-splash" role="img" aria-label="Black Book">
+    <img src="splash-mark.svg" alt="">
+    <div class="w">Black Book</div>
+    <div class="t">FOR MAINTENANCE ENGINEERS</div>
+  </div>
+  <script>
+    if (!/[?&]holdsplash=1/.test(location.search)) window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('bb-splash'); s.classList.add('gone'); setTimeout(function () { s.remove(); }, 400);
+    });
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,763 @@
+[
+ {
+  "id": "bolt_torque",
+  "category": "Fasteners",
+  "title": "Bolt tightening torque by grade (Nm)",
+  "columns": [
+   "Size",
+   "8.8 (Nm)",
+   "10.9 (Nm)",
+   "12.9 (Nm)",
+   "A2-70 (Nm)"
+  ],
+  "rows": [
+   [
+    "M4",
+    "3.0",
+    "4.4",
+    "5.1",
+    "1.7"
+   ],
+   [
+    "M5",
+    "5.9",
+    "8.7",
+    "10",
+    "3.4"
+   ],
+   [
+    "M6",
+    "10",
+    "15",
+    "18",
+    "5.9"
+   ],
+   [
+    "M8",
+    "25",
+    "36",
+    "43",
+    "14"
+   ],
+   [
+    "M10",
+    "49",
+    "72",
+    "84",
+    "28"
+   ],
+   [
+    "M12",
+    "85",
+    "125",
+    "145",
+    "48"
+   ],
+   [
+    "M14",
+    "135",
+    "200",
+    "235",
+    "77"
+   ],
+   [
+    "M16",
+    "210",
+    "310",
+    "365",
+    "118"
+   ],
+   [
+    "M20",
+    "425",
+    "610",
+    "710",
+    "230"
+   ],
+   [
+    "M24",
+    "730",
+    "1050",
+    "1220",
+    "–"
+   ],
+   [
+    "M30",
+    "1450",
+    "2100",
+    "2450",
+    "–"
+   ]
+  ],
+  "source": "Steel values in line with widely published VDI 2230 tables, μ≈0.14, ~90 % yield utilisation. A2-70 values from common supplier tables.",
+  "indicative": true,
+  "notes": "Indicative only. Use maker or design torque where given; lubrication changes torque a lot."
+ },
+ {
+  "id": "socket_cap",
+  "category": "Fasteners",
+  "title": "Socket head cap screws",
+  "columns": [
+   "Size",
+   "Head dia (mm)",
+   "Head height (mm)",
+   "Hex key (mm)"
+  ],
+  "rows": [
+   [
+    "M3",
+    "5.5",
+    "3",
+    "2.5"
+   ],
+   [
+    "M4",
+    "7",
+    "4",
+    "3"
+   ],
+   [
+    "M5",
+    "8.5",
+    "5",
+    "4"
+   ],
+   [
+    "M6",
+    "10",
+    "6",
+    "5"
+   ],
+   [
+    "M8",
+    "13",
+    "8",
+    "6"
+   ],
+   [
+    "M10",
+    "16",
+    "10",
+    "8"
+   ],
+   [
+    "M12",
+    "18",
+    "12",
+    "10"
+   ],
+   [
+    "M14",
+    "21",
+    "14",
+    "12"
+   ],
+   [
+    "M16",
+    "24",
+    "16",
+    "14"
+   ],
+   [
+    "M20",
+    "30",
+    "20",
+    "17"
+   ],
+   [
+    "M24",
+    "36",
+    "24",
+    "19"
+   ]
+  ],
+  "source": "ISO 4762 / DIN 912 nominal dimensions",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "hex_head",
+  "category": "Fasteners",
+  "title": "Hex head bolts and nuts",
+  "columns": [
+   "Size",
+   "AF ISO (mm)",
+   "AF DIN (old) mm",
+   "Head height (mm)",
+   "Nut height ISO 4032 (mm)"
+  ],
+  "rows": [
+   [
+    "M3",
+    "5.5",
+    "5.5",
+    "2",
+    "2.4"
+   ],
+   [
+    "M4",
+    "7",
+    "7",
+    "2.8",
+    "3.2"
+   ],
+   [
+    "M5",
+    "8",
+    "8",
+    "3.5",
+    "4.7"
+   ],
+   [
+    "M6",
+    "10",
+    "10",
+    "4",
+    "5.2"
+   ],
+   [
+    "M8",
+    "13",
+    "13",
+    "5.3",
+    "6.8"
+   ],
+   [
+    "M10",
+    "16",
+    "17",
+    "6.4",
+    "8.4"
+   ],
+   [
+    "M12",
+    "18",
+    "19",
+    "7.5",
+    "10.8"
+   ],
+   [
+    "M14",
+    "21",
+    "22",
+    "8.8",
+    "12.8"
+   ],
+   [
+    "M16",
+    "24",
+    "24",
+    "10",
+    "14.8"
+   ],
+   [
+    "M20",
+    "30",
+    "30",
+    "12.5",
+    "18"
+   ],
+   [
+    "M24",
+    "36",
+    "36",
+    "15",
+    "21.5"
+   ],
+   [
+    "M30",
+    "46",
+    "46",
+    "18.7",
+    "25.6"
+   ]
+  ],
+  "source": "ISO 4017/4014, DIN 933/931, ISO 4032",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "button_head",
+  "category": "Fasteners",
+  "title": "Button head socket screws",
+  "columns": [
+   "Size",
+   "Head dia (mm)",
+   "Head height (mm)",
+   "Hex key (mm)"
+  ],
+  "rows": [
+   [
+    "M3",
+    "5.7",
+    "1.65",
+    "2"
+   ],
+   [
+    "M4",
+    "7.6",
+    "2.2",
+    "2.5"
+   ],
+   [
+    "M5",
+    "9.5",
+    "2.75",
+    "3"
+   ],
+   [
+    "M6",
+    "10.5",
+    "3.3",
+    "4"
+   ],
+   [
+    "M8",
+    "14",
+    "4.4",
+    "5"
+   ],
+   [
+    "M10",
+    "17.5",
+    "5.5",
+    "6"
+   ],
+   [
+    "M12",
+    "21",
+    "6.6",
+    "8"
+   ]
+  ],
+  "source": "ISO 7380-1 nominal dimensions",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "washers",
+  "category": "Fasteners",
+  "title": "Plain washers (normal series)",
+  "columns": [
+   "Size",
+   "ID (mm)",
+   "OD (mm)",
+   "Thickness (mm)"
+  ],
+  "rows": [
+   [
+    "M3",
+    "3.2",
+    "7",
+    "0.5"
+   ],
+   [
+    "M4",
+    "4.3",
+    "9",
+    "0.8"
+   ],
+   [
+    "M5",
+    "5.3",
+    "10",
+    "1"
+   ],
+   [
+    "M6",
+    "6.4",
+    "12",
+    "1.6"
+   ],
+   [
+    "M8",
+    "8.4",
+    "16",
+    "1.6"
+   ],
+   [
+    "M10",
+    "10.5",
+    "20",
+    "2"
+   ],
+   [
+    "M12",
+    "13",
+    "24",
+    "2.5"
+   ],
+   [
+    "M16",
+    "17",
+    "30",
+    "3"
+   ],
+   [
+    "M20",
+    "21",
+    "37",
+    "3"
+   ],
+   [
+    "M24",
+    "25",
+    "44",
+    "4"
+   ]
+  ],
+  "source": "ISO 7089 / ISO 7090",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "nuts",
+  "category": "Fasteners",
+  "title": "Nut types",
+  "columns": [
+   "Type",
+   "Standard",
+   "Height (×d approx)",
+   "Use"
+  ],
+  "rows": [
+   [
+    "Hex nut",
+    "ISO 4032",
+    "0.8–0.9",
+    "General"
+   ],
+   [
+    "Thin / jam nut",
+    "ISO 4035",
+    "0.5",
+    "Locking against a full nut"
+   ],
+   [
+    "Nyloc",
+    "ISO 7040",
+    "~1.2",
+    "Vibration, single use preferred"
+   ],
+   [
+    "Flange nut",
+    "EN 1661",
+    "~1",
+    "Spreads load"
+   ],
+   [
+    "All-metal lock nut",
+    "ISO 7042",
+    "~1",
+    "Higher temperature"
+   ],
+   [
+    "Dome / acorn",
+    "DIN 1587",
+    "~1.8",
+    "Covers thread end"
+   ]
+  ],
+  "source": "Standard titles as published",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "circlips_ext",
+  "category": "Fasteners",
+  "title": "External circlips (shaft)",
+  "columns": [
+   "Shaft (mm)",
+   "Groove dia (mm)",
+   "Groove width (mm)",
+   "Clip thickness (mm)"
+  ],
+  "rows": [
+   [
+    "10",
+    "9.6",
+    "1.1",
+    "1.0"
+   ],
+   [
+    "12",
+    "11.5",
+    "1.1",
+    "1.0"
+   ],
+   [
+    "15",
+    "14.3",
+    "1.1",
+    "1.0"
+   ],
+   [
+    "16",
+    "15.2",
+    "1.1",
+    "1.0"
+   ],
+   [
+    "20",
+    "19.0",
+    "1.3",
+    "1.2"
+   ],
+   [
+    "25",
+    "23.9",
+    "1.3",
+    "1.2"
+   ],
+   [
+    "30",
+    "28.6",
+    "1.6",
+    "1.5"
+   ],
+   [
+    "35",
+    "33.0",
+    "1.85",
+    "1.75"
+   ],
+   [
+    "40",
+    "37.5",
+    "1.85",
+    "1.75"
+   ]
+  ],
+  "source": "DIN 471 (commonly published values)",
+  "indicative": true,
+  "notes": ""
+ },
+ {
+  "id": "circlips_int",
+  "category": "Fasteners",
+  "title": "Internal circlips (bore)",
+  "columns": [
+   "Bore (mm)",
+   "Groove dia (mm)",
+   "Groove width (mm)",
+   "Clip thickness (mm)"
+  ],
+  "rows": [
+   [
+    "20",
+    "21.0",
+    "1.1",
+    "1.0"
+   ],
+   [
+    "22",
+    "23.0",
+    "1.1",
+    "1.0"
+   ],
+   [
+    "25",
+    "26.2",
+    "1.3",
+    "1.2"
+   ],
+   [
+    "30",
+    "31.4",
+    "1.3",
+    "1.2"
+   ],
+   [
+    "35",
+    "37.0",
+    "1.6",
+    "1.5"
+   ],
+   [
+    "40",
+    "42.5",
+    "1.85",
+    "1.75"
+   ],
+   [
+    "47",
+    "49.5",
+    "1.85",
+    "1.75"
+   ],
+   [
+    "52",
+    "55.0",
+    "2.15",
+    "2.0"
+   ]
+  ],
+  "source": "DIN 472 (commonly published values)",
+  "indicative": true,
+  "notes": ""
+ },
+ {
+  "id": "dowels",
+  "category": "Fasteners",
+  "title": "Dowel pins",
+  "columns": [
+   "Nominal dia (mm)",
+   "Pin tolerance",
+   "Hole for press fit",
+   "Hole for slip fit"
+  ],
+  "rows": [
+   [
+    "2",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "3",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "4",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "5",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "6",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "8",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "10",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "12",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "16",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ],
+   [
+    "20",
+    "m6",
+    "H7 (reamed)",
+    "F7 / G7"
+   ]
+  ],
+  "source": "ISO 8734 (hardened, m6); hole guidance general practice",
+  "indicative": true,
+  "notes": ""
+ },
+ {
+  "id": "keys",
+  "category": "Fasteners",
+  "title": "Parallel keys and keyways",
+  "columns": [
+   "Shaft dia (mm)",
+   "Key b×h mm",
+   "Shaft depth t1 (mm)",
+   "Hub depth t2 (mm)"
+  ],
+  "rows": [
+   [
+    "6–8",
+    "2×2",
+    "1.2",
+    "1.0"
+   ],
+   [
+    "8–10",
+    "3×3",
+    "1.8",
+    "1.4"
+   ],
+   [
+    "10–12",
+    "4×4",
+    "2.5",
+    "1.8"
+   ],
+   [
+    "12–17",
+    "5×5",
+    "3.0",
+    "2.3"
+   ],
+   [
+    "17–22",
+    "6×6",
+    "3.5",
+    "2.8"
+   ],
+   [
+    "22–30",
+    "8×7",
+    "4.0",
+    "3.3"
+   ],
+   [
+    "30–38",
+    "10×8",
+    "5.0",
+    "3.3"
+   ],
+   [
+    "38–44",
+    "12×8",
+    "5.0",
+    "3.3"
+   ],
+   [
+    "44–50",
+    "14×9",
+    "5.5",
+    "3.8"
+   ],
+   [
+    "50–58",
+    "16×10",
+    "6.0",
+    "4.3"
+   ],
+   [
+    "58–65",
+    "18×11",
+    "7.0",
+    "4.4"
+   ],
+   [
+    "65–75",
+    "20×12",
+    "7.5",
+    "4.9"
+   ]
+  ],
+  "source": "DIN 6885-1 / BS 4235-1 (commonly published values)",
+  "indicative": false,
+  "notes": ""
+ }
+]

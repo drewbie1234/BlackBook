@@ -1,0 +1,147 @@
+PASS SNES netplay, 0 ms one-way: 900 frames in 15.0 s, rtt 0 ms, stalls 0/0, desync 0/0, state identical (298 non-zero bytes)
+PASS SNES battery save left untouched after netplay
+PASS SNES other phone left: host plays on alone
+PASS SNES netplay, 15 ms one-way: 900 frames in 15.0 s, rtt 30 ms, stalls 0/0, desync 0/0, state identical (298 non-zero bytes)
+PASS SNES battery save left untouched after netplay
+PASS SNES other phone left: host plays on alone
+PASS SNES netplay, 40 ms one-way: 900 frames in 15.0 s, rtt 80 ms, stalls 0/0, desync 0/0, state identical (298 non-zero bytes)
+PASS SNES battery save left untouched after netplay
+PASS SNES other phone left: host plays on alone
+PASS SNES control: a corrupted input stream is caught as out of sync (desync 1/1)
+ALL PASS
+PASS Mega Drive netplay, 0 ms one-way: 900 frames in 15.0 s, rtt 0 ms, stalls 0/0, desync 0/0, state identical (379 non-zero bytes)
+PASS Mega Drive battery save left untouched after netplay
+PASS Mega Drive other phone left: host plays on alone
+PASS Mega Drive netplay, 15 ms one-way: 900 frames in 15.0 s, rtt 30 ms, stalls 0/0, desync 0/0, state identical (402 non-zero bytes)
+PASS Mega Drive battery save left untouched after netplay
+PASS Mega Drive other phone left: host plays on alone
+PASS Mega Drive netplay, 40 ms one-way: 900 frames in 15.0 s, rtt 80 ms, stalls 0/0, desync 0/0, state identical (403 non-zero bytes)
+PASS Mega Drive battery save left untouched after netplay
+PASS Mega Drive other phone left: host plays on alone
+ALL PASS
+Starting PCSX-ReARMed c881679 (cc 14.2.0 64bit pic ssse3 lightrec gpu=neon)
+build time: Oct 13 2026 01:23:05
+8 cpu core(s) detected
+Regular mmap to address 0x10000000 succeeded
+Regular mmap to address 0x10200000 succeeded
+Regular mmap to address 0x10400000 succeeded
+Regular mmap to address 0x10600000 succeeded
+Regular mmap to address 0x2fc00000 succeeded
+Regular mmap to address 0x10800000 succeeded
+Memory map is sub-par. Emitted code will be slow.
+Using 32-bit LUT
+No BIOS files found.
+Starting PCSX-ReARMed c881679 (cc 14.2.0 64bit pic ssse3 lightrec gpu=neon)
+build time: Oct 13 2026 01:23:05
+8 cpu core(s) detected
+Regular mmap to address 0x40000000 succeeded
+Regular mmap to address 0x40200000 succeeded
+Regular mmap to address 0x40400000 succeeded
+Regular mmap to address 0x40600000 succeeded
+Regular mmap to address 0x5fc00000 succeeded
+Regular mmap to address 0x40800000 succeeded
+Memory map is sub-par. Emitted code will be slow.
+Using 32-bit LUT
+No BIOS files found.
+Using PIXEL_FORMAT 2
+cdrom precache: 12 buffers
+plugin: /builtin_gpu
+plugin: /builtin_spu
+Plugins loaded.
+Loaded CD Image: /tmp/np_psx.exe[2048] (4096 bytes).
+Track 01 DATA  - Start 00:02:00, Length 00:00:02
+End 00:02:02 (sector 152)
+cdrom precache: 12 buffers
+memcard 1 is libretro-managed
+Loading memory card /tmp/pcsx-card2.mcd
+Lightrec RAM usage: IR 0 KiB, CODE 0 KiB, MIPS 0 KiB, TOTAL 2705 KiB, avg. IPI 0.000000
+Memory map is sub-par. Emitted code will be slow.
+Using 32-bit LUT
+HLE BIOS initialized.
+note: running with HLE BIOS, expect compatibility problems
+----------------------------------------------------------
+Using PIXEL_FORMAT 2
+cdrom precache: 12 buffers
+plugin: /builtin_gpu
+plugin: /builtin_spu
+Plugins loaded.
+Loaded CD Image: /tmp/np_psx.exe[2048] (4096 bytes).
+Track 01 DATA  - Start 00:02:00, Length 00:00:02
+End 00:02:02 (sector 152)
+cdrom precache: 12 buffers
+memcard 1 is libretro-managed
+Loading memory card /tmp/pcsx-card2.mcd
+Lightrec RAM usage: IR 0 KiB, CODE 0 KiB, MIPS 0 KiB, TOTAL 2705 KiB, avg. IPI 0.000000
+Memory map is sub-par. Emitted code will be slow.
+Using 32-bit LUT
+HLE BIOS initialized.
+note: running with HLE BIOS, expect compatibility problems
+----------------------------------------------------------
+HLE BIOS initialized.
+HLE BIOS initialized.
+PASS PlayStation netplay, 0 ms one-way: 900 frames in 15.0 s, rtt 0 ms, stalls 0/0, desync 0/0, state identical (145006 non-zero bytes)
+PASS PlayStation battery save left untouched after netplay
+PASS PlayStation other phone left: host plays on alone
+Using PIXEL_FORMAT 2
+plugin: /builtin_gpu
+plugin: /builtin_spu
+Plugins loaded.
+Loaded CD Image: /tmp/np_psx.exe[2048] (4096 bytes).
+Track 01 DATA  - Start 00:02:00, Length 00:00:02
+End 00:02:02 (sector 152)
+cdrom precache: 12 buffers
+memcard 1 is libretro-managed
+Loading memory card /tmp/pcsx-card2.mcd
+HLE BIOS initialized.
+note: running with HLE BIOS, expect compatibility problems
+----------------------------------------------------------
+Using PIXEL_FORMAT 2
+plugin: /builtin_gpu
+plugin: /builtin_spu
+Plugins loaded.
+Loaded CD Image: /tmp/np_psx.exe[2048] (4096 bytes).
+Track 01 DATA  - Start 00:02:00, Length 00:00:02
+End 00:02:02 (sector 152)
+cdrom precache: 12 buffers
+memcard 1 is libretro-managed
+Loading memory card /tmp/pcsx-card2.mcd
+HLE BIOS initialized.
+note: running with HLE BIOS, expect compatibility problems
+----------------------------------------------------------
+HLE BIOS initialized.
+HLE BIOS initialized.
+PASS PlayStation netplay, 15 ms one-way: 900 frames in 15.0 s, rtt 30 ms, stalls 0/0, desync 0/0, state identical (145006 non-zero bytes)
+PASS PlayStation battery save left untouched after netplay
+PASS PlayStation other phone left: host plays on alone
+Using PIXEL_FORMAT 2
+plugin: /builtin_gpu
+plugin: /builtin_spu
+Plugins loaded.
+Loaded CD Image: /tmp/np_psx.exe[2048] (4096 bytes).
+Track 01 DATA  - Start 00:02:00, Length 00:00:02
+End 00:02:02 (sector 152)
+cdrom precache: 12 buffers
+memcard 1 is libretro-managed
+Loading memory card /tmp/pcsx-card2.mcd
+HLE BIOS initialized.
+note: running with HLE BIOS, expect compatibility problems
+----------------------------------------------------------
+Using PIXEL_FORMAT 2
+plugin: /builtin_gpu
+plugin: /builtin_spu
+Plugins loaded.
+Loaded CD Image: /tmp/np_psx.exe[2048] (4096 bytes).
+Track 01 DATA  - Start 00:02:00, Length 00:00:02
+End 00:02:02 (sector 152)
+cdrom precache: 12 buffers
+memcard 1 is libretro-managed
+Loading memory card /tmp/pcsx-card2.mcd
+HLE BIOS initialized.
+note: running with HLE BIOS, expect compatibility problems
+----------------------------------------------------------
+HLE BIOS initialized.
+HLE BIOS initialized.
+PASS PlayStation netplay, 40 ms one-way: 900 frames in 15.0 s, rtt 80 ms, stalls 5/5, desync 0/0, state identical (145006 non-zero bytes)
+PASS PlayStation battery save left untouched after netplay
+PASS PlayStation other phone left: host plays on alone
+ALL PASS

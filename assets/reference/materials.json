@@ -1,0 +1,250 @@
+[
+ {
+  "id": "density",
+  "category": "Materials",
+  "title": "Material densities",
+  "columns": [
+   "Material",
+   "Density (g/cm³)",
+   "kg/m³"
+  ],
+  "rows": [
+   [
+    "Mild steel",
+    "7.85",
+    "7850"
+   ],
+   [
+    "Stainless 304/316",
+    "7.95",
+    "7950"
+   ],
+   [
+    "Cast iron (grey)",
+    "7.2",
+    "7200"
+   ],
+   [
+    "Aluminium (pure/6082)",
+    "2.7",
+    "2700"
+   ],
+   [
+    "Aluminium 7075",
+    "2.81",
+    "2810"
+   ],
+   [
+    "Brass CZ121",
+    "8.5",
+    "8500"
+   ],
+   [
+    "Copper",
+    "8.96",
+    "8960"
+   ],
+   [
+    "Phosphor bronze",
+    "8.8",
+    "8800"
+   ],
+   [
+    "Titanium Ti-6Al-4V",
+    "4.43",
+    "4430"
+   ],
+   [
+    "Inconel 718",
+    "8.19",
+    "8189"
+   ],
+   [
+    "Nickel",
+    "8.9",
+    "8900"
+   ],
+   [
+    "Tungsten carbide",
+    "15.6",
+    "15600"
+   ],
+   [
+    "PTFE",
+    "2.2",
+    "2200"
+   ],
+   [
+    "Nylon 6/6",
+    "1.14",
+    "1140"
+   ],
+   [
+    "Acetal (POM)",
+    "1.41",
+    "1410"
+   ],
+   [
+    "PEEK",
+    "1.32",
+    "1320"
+   ]
+  ],
+  "source": "Typical values from freely published material data",
+  "indicative": true,
+  "notes": ""
+ },
+ {
+  "id": "steel_equiv",
+  "category": "Materials",
+  "title": "Steel equivalents",
+  "columns": [
+   "EN number",
+   "EN name",
+   "BS 970 (old EN)",
+   "AISI/SAE"
+  ],
+  "rows": [
+   [
+    "1.0038",
+    "S235JR",
+    "40B (old)",
+    "A36 (approx.)"
+   ],
+   [
+    "1.0503",
+    "C45",
+    "080M46",
+    "1045"
+   ],
+   [
+    "1.0511",
+    "C40",
+    "080M40 (EN8)",
+    "1040"
+   ],
+   [
+    "1.0718",
+    "11SMnPb30",
+    "230M07 Pb (EN1A Pb)",
+    "12L14"
+   ],
+   [
+    "1.7225",
+    "42CrMo4",
+    "708M40 (EN19)",
+    "4140"
+   ],
+   [
+    "1.6582",
+    "34CrNiMo6",
+    "817M40 (EN24)",
+    "4340"
+   ],
+   [
+    "1.3505",
+    "100Cr6",
+    "535A99 (EN31)",
+    "52100"
+   ],
+   [
+    "1.4301",
+    "X5CrNi18-10",
+    "304S31 (EN58E)",
+    "304"
+   ],
+   [
+    "1.4305",
+    "X8CrNiS18-9",
+    "303S31 (EN58M)",
+    "303"
+   ],
+   [
+    "1.4401",
+    "X5CrNiMo17-12-2",
+    "316S31 (EN58J)",
+    "316"
+   ],
+   [
+    "1.2379",
+    "X153CrMoV12",
+    "BD2 (approx.)",
+    "D2"
+   ],
+   [
+    "1.2510",
+    "100MnCrW4",
+    "BO1",
+    "O1"
+   ]
+  ],
+  "source": "EN 10027, BS 970 cross-references as commonly published",
+  "indicative": true,
+  "notes": "Equivalents are near, not identical – check the spec."
+ },
+ {
+  "id": "hardness",
+  "category": "Materials",
+  "title": "Hardness conversion (steel)",
+  "columns": [
+   "HRC",
+   "HV",
+   "HB"
+  ],
+  "rows": [
+   [
+    "20",
+    "238",
+    "226"
+   ],
+   [
+    "25",
+    "266",
+    "253"
+   ],
+   [
+    "30",
+    "302",
+    "286"
+   ],
+   [
+    "35",
+    "345",
+    "327"
+   ],
+   [
+    "40",
+    "392",
+    "371"
+   ],
+   [
+    "45",
+    "446",
+    "421"
+   ],
+   [
+    "50",
+    "513",
+    "481"
+   ],
+   [
+    "55",
+    "595",
+    "–"
+   ],
+   [
+    "60",
+    "697",
+    "–"
+   ],
+   [
+    "65",
+    "832",
+    "–"
+   ]
+  ],
+  "source": "ASTM E140 / ISO 18265 approximate conversions for steel",
+  "indicative": true,
+  "notes": ""
+ }
+]

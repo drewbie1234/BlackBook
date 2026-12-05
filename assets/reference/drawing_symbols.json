@@ -1,0 +1,182 @@
+[
+ {
+  "id": "gdt",
+  "category": "Drawing symbols",
+  "title": "GD&T symbols",
+  "columns": [
+   "Symbol",
+   "Characteristic",
+   "Datum needed"
+  ],
+  "rows": [
+   [
+    "⏤",
+    "Straightness",
+    "No"
+   ],
+   [
+    "⏥",
+    "Flatness",
+    "No"
+   ],
+   [
+    "○",
+    "Circularity (roundness)",
+    "No"
+   ],
+   [
+    "⌭",
+    "Cylindricity",
+    "No"
+   ],
+   [
+    "⌒",
+    "Profile of a line",
+    "Optional"
+   ],
+   [
+    "⌓",
+    "Profile of a surface",
+    "Optional"
+   ],
+   [
+    "⟂",
+    "Perpendicularity",
+    "Yes"
+   ],
+   [
+    "∠",
+    "Angularity",
+    "Yes"
+   ],
+   [
+    "∥",
+    "Parallelism",
+    "Yes"
+   ],
+   [
+    "⌖",
+    "Position",
+    "Usually"
+   ],
+   [
+    "◎",
+    "Concentricity / coaxiality",
+    "Yes"
+   ],
+   [
+    "⌯",
+    "Symmetry",
+    "Yes"
+   ],
+   [
+    "↗",
+    "Circular run-out",
+    "Yes"
+   ],
+   [
+    "⌰",
+    "Total run-out",
+    "Yes"
+   ],
+   [
+    "Ⓜ",
+    "Maximum material condition",
+    "—"
+   ],
+   [
+    "Ⓛ",
+    "Least material condition",
+    "—"
+   ],
+   [
+    "Ⓕ",
+    "Free state",
+    "—"
+   ],
+   [
+    "Ⓟ",
+    "Projected tolerance zone",
+    "—"
+   ],
+   [
+    "Ⓔ",
+    "Envelope requirement (ISO)",
+    "—"
+   ]
+  ],
+  "source": "ISO 1101 / ASME Y14.5 symbol meanings",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "welding",
+  "category": "Drawing symbols",
+  "title": "Welding symbols basics",
+  "columns": [
+   "Element",
+   "Meaning"
+  ],
+  "rows": [
+   [
+    "Triangle",
+    "Fillet weld"
+   ],
+   [
+    "Two parallel lines",
+    "Square butt weld"
+   ],
+   [
+    "V",
+    "Single-V butt weld"
+   ],
+   [
+    "Half V (one vertical)",
+    "Single-bevel butt"
+   ],
+   [
+    "U / J shapes",
+    "Single-U / single-J butt"
+   ],
+   [
+    "Rectangle",
+    "Plug or slot weld"
+   ],
+   [
+    "Circle on the line",
+    "Spot weld"
+   ],
+   [
+    "Circle with two lines",
+    "Seam weld"
+   ],
+   [
+    "Circle at arrow/line junction",
+    "Weld all round"
+   ],
+   [
+    "Flag at junction",
+    "Site (field) weld"
+   ],
+   [
+    "Symbol below solid ref. line (ISO)",
+    "Weld on arrow side"
+   ],
+   [
+    "Symbol on dashed line (ISO)",
+    "Weld on other side"
+   ],
+   [
+    "Number before fillet",
+    "Throat (a) or leg (z) size, mm"
+   ],
+   [
+    "Tail",
+    "Process or specification reference"
+   ]
+  ],
+  "source": "ISO 2553 / AWS A2.4 basic conventions",
+  "indicative": true,
+  "notes": "ISO and AWS differ on arrow/other side placement."
+ }
+]

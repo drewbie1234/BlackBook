@@ -1,0 +1,844 @@
+[
+ {
+  "id": "cable_rating",
+  "category": "Electrical",
+  "title": "Cable current rating (indicative)",
+  "columns": [
+   "Size (mm²)",
+   "Method A (A)",
+   "Method B (A)",
+   "Method C (A)"
+  ],
+  "rows": [
+   [
+    "1.0",
+    "11",
+    "13.5",
+    "15"
+   ],
+   [
+    "1.5",
+    "14.5",
+    "17.5",
+    "19.5"
+   ],
+   [
+    "2.5",
+    "19.5",
+    "24",
+    "27"
+   ],
+   [
+    "4",
+    "26",
+    "32",
+    "36"
+   ],
+   [
+    "6",
+    "34",
+    "41",
+    "46"
+   ],
+   [
+    "10",
+    "46",
+    "57",
+    "63"
+   ],
+   [
+    "16",
+    "61",
+    "76",
+    "85"
+   ]
+  ],
+  "source": "In line with BS 7671 Appendix 4 Table 4D1A (2-core PVC 70 °C, 30 °C ambient)",
+  "indicative": true,
+  "notes": "INDICATIVE ONLY – apply grouping, temperature and insulation factors; check BS 7671."
+ },
+ {
+  "id": "awg",
+  "category": "Electrical",
+  "title": "AWG to mm²",
+  "columns": [
+   "AWG",
+   "mm²",
+   "Dia (mm)"
+  ],
+  "rows": [
+   [
+    "30",
+    "0.0509",
+    "0.255"
+   ],
+   [
+    "28",
+    "0.081",
+    "0.321"
+   ],
+   [
+    "26",
+    "0.129",
+    "0.405"
+   ],
+   [
+    "24",
+    "0.205",
+    "0.511"
+   ],
+   [
+    "22",
+    "0.326",
+    "0.644"
+   ],
+   [
+    "20",
+    "0.518",
+    "0.812"
+   ],
+   [
+    "18",
+    "0.823",
+    "1.024"
+   ],
+   [
+    "16",
+    "1.31",
+    "1.291"
+   ],
+   [
+    "14",
+    "2.08",
+    "1.628"
+   ],
+   [
+    "12",
+    "3.31",
+    "2.053"
+   ],
+   [
+    "10",
+    "5.26",
+    "2.588"
+   ],
+   [
+    "8",
+    "8.37",
+    "3.264"
+   ],
+   [
+    "6",
+    "13.3",
+    "4.115"
+   ],
+   [
+    "4",
+    "21.2",
+    "5.189"
+   ],
+   [
+    "2",
+    "33.6",
+    "6.544"
+   ]
+  ],
+  "source": "ASTM B258 (AWG geometric series)",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "fuses",
+  "category": "Electrical",
+  "title": "Fuse and MCB types",
+  "columns": [
+   "Type",
+   "Standard",
+   "Use"
+  ],
+  "rows": [
+   [
+    "gG",
+    "IEC 60269",
+    "General purpose, full-range protection"
+   ],
+   [
+    "aM",
+    "IEC 60269",
+    "Motor circuits – short-circuit only, use with overload"
+   ],
+   [
+    "aR / gR",
+    "IEC 60269-4",
+    "Semiconductor (drives, rectifiers) – very fast"
+   ],
+   [
+    "BS 88",
+    "BS 88 / IEC 60269",
+    "Industrial HRC cartridge"
+   ],
+   [
+    "BS 1362",
+    "BS 1362",
+    "UK plug fuse 3/5/13 A"
+   ],
+   [
+    "20×5 mm F / T",
+    "IEC 60127",
+    "Glass/ceramic, fast (F) or time-delay (T)"
+   ],
+   [
+    "MCB type B",
+    "BS EN 60898",
+    "Trips at 3–5 × In – resistive/general"
+   ],
+   [
+    "MCB type C",
+    "BS EN 60898",
+    "Trips at 5–10 × In – motors, inductive"
+   ],
+   [
+    "MCB type D",
+    "BS EN 60898",
+    "Trips at 10–20 × In – high inrush"
+   ]
+  ],
+  "source": "Standard titles and trip bands as published",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "motor_flc",
+  "category": "Electrical",
+  "title": "Motor full-load current, 3-phase 400 V",
+  "columns": [
+   "kW",
+   "Approx. FLC (A)",
+   "Approx. FLC at 230 V 3-ph (A)"
+  ],
+  "rows": [
+   [
+    "0.37",
+    "1.1",
+    "1.9"
+   ],
+   [
+    "0.55",
+    "1.5",
+    "2.6"
+   ],
+   [
+    "0.75",
+    "1.9",
+    "3.3"
+   ],
+   [
+    "1.1",
+    "2.6",
+    "4.5"
+   ],
+   [
+    "1.5",
+    "3.5",
+    "6.1"
+   ],
+   [
+    "2.2",
+    "5.0",
+    "8.7"
+   ],
+   [
+    "3",
+    "6.5",
+    "11.3"
+   ],
+   [
+    "4",
+    "8.5",
+    "14.8"
+   ],
+   [
+    "5.5",
+    "11.5",
+    "20.0"
+   ],
+   [
+    "7.5",
+    "15.5",
+    "27.0"
+   ],
+   [
+    "11",
+    "22",
+    "38.3"
+   ],
+   [
+    "15",
+    "29",
+    "50.4"
+   ],
+   [
+    "18.5",
+    "35",
+    "60.9"
+   ],
+   [
+    "22",
+    "41",
+    "71.3"
+   ],
+   [
+    "30",
+    "55",
+    "95.7"
+   ],
+   [
+    "37",
+    "66",
+    "114.8"
+   ],
+   [
+    "45",
+    "80",
+    "139.1"
+   ],
+   [
+    "55",
+    "97",
+    "168.7"
+   ],
+   [
+    "75",
+    "132",
+    "229.6"
+   ]
+  ],
+  "source": "Typical 4-pole IE2/IE3 values compiled from freely published maker tables",
+  "indicative": true,
+  "notes": "Use the rating plate where available."
+ },
+ {
+  "id": "ip",
+  "category": "Electrical",
+  "title": "IP ratings (IEC 60529)",
+  "columns": [
+   "Digit",
+   "1st: solids",
+   "2nd: water"
+  ],
+  "rows": [
+   [
+    "0",
+    "No protection",
+    "No protection"
+   ],
+   [
+    "1",
+    "> 50 mm",
+    "Dripping water"
+   ],
+   [
+    "2",
+    "> 12.5 mm (fingers)",
+    "Drips tilted 15°"
+   ],
+   [
+    "3",
+    "> 2.5 mm (tools)",
+    "Spraying water"
+   ],
+   [
+    "4",
+    "> 1 mm (wires)",
+    "Splashing water"
+   ],
+   [
+    "5",
+    "Dust protected",
+    "Water jets"
+   ],
+   [
+    "6",
+    "Dust tight",
+    "Powerful water jets"
+   ],
+   [
+    "7",
+    "—",
+    "Immersion to 1 m"
+   ],
+   [
+    "8",
+    "—",
+    "Continuous immersion (maker states)"
+   ],
+   [
+    "9",
+    "—",
+    "High-pressure, high-temperature wash (9K)"
+   ]
+  ],
+  "source": "IEC 60529",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "nema",
+  "category": "Electrical",
+  "title": "NEMA enclosure types",
+  "columns": [
+   "Type",
+   "Use",
+   "Rough IP equivalent"
+  ],
+  "rows": [
+   [
+    "1",
+    "Indoor, general",
+    "IP20"
+   ],
+   [
+    "3R",
+    "Outdoor, rain",
+    "IP24"
+   ],
+   [
+    "4",
+    "Indoor/outdoor, hose-down",
+    "IP66"
+   ],
+   [
+    "4X",
+    "As 4 plus corrosion resistant",
+    "IP66"
+   ],
+   [
+    "12",
+    "Indoor, dust and drips",
+    "IP54"
+   ],
+   [
+    "13",
+    "Indoor, dust, oil and coolant",
+    "IP54"
+   ]
+  ],
+  "source": "NEMA 250; IP equivalents are approximate only – they are not a direct conversion",
+  "indicative": true,
+  "notes": ""
+ },
+ {
+  "id": "resistor_code",
+  "category": "Electrical",
+  "title": "Resistor colour code",
+  "columns": [
+   "Colour",
+   "Digit",
+   "Multiplier",
+   "Tolerance"
+  ],
+  "rows": [
+   [
+    "Black",
+    "0",
+    "×1",
+    "—"
+   ],
+   [
+    "Brown",
+    "1",
+    "×10",
+    "±1 %"
+   ],
+   [
+    "Red",
+    "2",
+    "×100",
+    "±2 %"
+   ],
+   [
+    "Orange",
+    "3",
+    "×1k",
+    "—"
+   ],
+   [
+    "Yellow",
+    "4",
+    "×10k",
+    "—"
+   ],
+   [
+    "Green",
+    "5",
+    "×100k",
+    "±0.5 %"
+   ],
+   [
+    "Blue",
+    "6",
+    "×1M",
+    "±0.25 %"
+   ],
+   [
+    "Violet",
+    "7",
+    "×10M",
+    "±0.1 %"
+   ],
+   [
+    "Grey",
+    "8",
+    "—",
+    "±0.05 %"
+   ],
+   [
+    "White",
+    "9",
+    "—",
+    "—"
+   ],
+   [
+    "Gold",
+    "—",
+    "×0.1",
+    "±5 %"
+   ],
+   [
+    "Silver",
+    "—",
+    "×0.01",
+    "±10 %"
+   ]
+  ],
+  "source": "IEC 60062",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "e_series",
+  "category": "Electrical",
+  "title": "E12 / E24 preferred values",
+  "columns": [
+   "Series",
+   "Values"
+  ],
+  "rows": [
+   [
+    "E12",
+    "10 12 15 18 22 27 33 39 47 56 68 82"
+   ],
+   [
+    "E24",
+    "10 11 12 13 15 16 18 20 22 24 27 30 33 36 39 43 47 51 56 62 68 75 82 91"
+   ]
+  ],
+  "source": "IEC 60063",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "cap_code",
+  "category": "Electrical",
+  "title": "Capacitor codes",
+  "columns": [
+   "Code",
+   "Meaning"
+  ],
+  "rows": [
+   [
+    "3-digit (e.g. 104)",
+    "Two digits + number of zeros, in pF: 104 = 100 000 pF = 100 nF"
+   ],
+   [
+    "102",
+    "1 nF"
+   ],
+   [
+    "103",
+    "10 nF"
+   ],
+   [
+    "474",
+    "470 nF"
+   ],
+   [
+    "R or decimal",
+    "4R7 = 4.7 pF"
+   ],
+   [
+    "F / G / J",
+    "±1 % / ±2 % / ±5 %"
+   ],
+   [
+    "K / M",
+    "±10 % / ±20 %"
+   ],
+   [
+    "Z",
+    "+80 / −20 %"
+   ]
+  ],
+  "source": "IEC 60062",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "wiring_colours",
+  "category": "Electrical",
+  "title": "Wiring colours",
+  "columns": [
+   "Conductor",
+   "UK old (pre-2004)",
+   "UK / EU new (harmonised)",
+   "US (typical)"
+  ],
+  "rows": [
+   [
+    "Line (1-phase)",
+    "Red",
+    "Brown",
+    "Black"
+   ],
+   [
+    "Neutral",
+    "Black",
+    "Blue",
+    "White"
+   ],
+   [
+    "Earth",
+    "Green/yellow",
+    "Green/yellow",
+    "Green or bare"
+   ],
+   [
+    "L1",
+    "Red",
+    "Brown",
+    "Black (208 V) / Brown (480 V)"
+   ],
+   [
+    "L2",
+    "Yellow",
+    "Black",
+    "Red / Orange"
+   ],
+   [
+    "L3",
+    "Blue",
+    "Grey",
+    "Blue / Yellow"
+   ],
+   [
+    "AC control",
+    "—",
+    "Red (IEC 60204-1)",
+    "Red (NFPA 79)"
+   ],
+   [
+    "DC control",
+    "—",
+    "Dark blue",
+    "Blue"
+   ],
+   [
+    "Interlock from external supply",
+    "—",
+    "Orange",
+    "Yellow / orange"
+   ]
+  ],
+  "source": "BS 7671 harmonised colours, IEC 60204-1, NFPA 79 / NEC (typical practice)",
+  "indicative": true,
+  "notes": "Never rely on colour alone – always test."
+ },
+ {
+  "id": "star_delta",
+  "category": "Electrical",
+  "title": "Star / delta reference",
+  "columns": [
+   "Item",
+   "Star (Y)",
+   "Delta (Δ)"
+  ],
+  "rows": [
+   [
+    "Line voltage",
+    "V_L = √3 × V_ph",
+    "V_L = V_ph"
+   ],
+   [
+    "Line current",
+    "I_L = I_ph",
+    "I_L = √3 × I_ph"
+   ],
+   [
+    "Terminal links",
+    "W2–U2–V2 linked",
+    "U1–W2, V1–U2, W1–V2"
+   ],
+   [
+    "Starting current",
+    "≈ ⅓ of DOL",
+    "Full DOL"
+   ],
+   [
+    "Starting torque",
+    "≈ ⅓ of DOL",
+    "Full"
+   ],
+   [
+    "Contactors",
+    "KM1 main + KM2 star",
+    "KM1 main + KM3 delta"
+   ],
+   [
+    "Changeover",
+    "Timer, typically 5–10 s, with mechanical interlock",
+    ""
+   ]
+  ],
+  "source": "Standard 3-phase theory; terminal marking per IEC 60034-8",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "three_phase",
+  "category": "Electrical",
+  "title": "3-phase formulas",
+  "columns": [
+   "Quantity",
+   "Formula"
+  ],
+  "rows": [
+   [
+    "Real power",
+    "P = √3 × V_L × I_L × cos φ"
+   ],
+   [
+    "Apparent power",
+    "S = √3 × V_L × I_L"
+   ],
+   [
+    "Reactive power",
+    "Q = √3 × V_L × I_L × sin φ"
+   ],
+   [
+    "Motor current",
+    "I = P_out / (√3 × V × cos φ × η)"
+   ],
+   [
+    "Torque",
+    "T (Nm) = 9550 × P (kW) / n (rpm)"
+   ],
+   [
+    "Synchronous speed",
+    "n_s = 120 × f / poles"
+   ],
+   [
+    "Slip",
+    "s = (n_s − n) / n_s"
+   ]
+  ],
+  "source": "Standard electrical theory",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "sensor_wiring",
+  "category": "Electrical",
+  "title": "Sensor wiring (3/4-wire DC)",
+  "columns": [
+   "Wire",
+   "Colour",
+   "PNP (sourcing)",
+   "NPN (sinking)"
+  ],
+  "rows": [
+   [
+    "1",
+    "Brown",
+    "+24 V",
+    "+24 V"
+   ],
+   [
+    "3",
+    "Blue",
+    "0 V",
+    "0 V"
+   ],
+   [
+    "4",
+    "Black",
+    "Output switches +24 V to load (load to 0 V)",
+    "Output switches 0 V to load (load to +24 V)"
+   ],
+   [
+    "2",
+    "White",
+    "2nd output / NC (4-wire)",
+    "2nd output / NC (4-wire)"
+   ],
+   [
+    "PLC input",
+    "—",
+    "Sinking input (EU usual)",
+    "Sourcing input"
+   ]
+  ],
+  "source": "IEC 60947-5-2 colour coding; M12 pin numbers",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "ma_scaling",
+  "category": "Electrical",
+  "title": "4–20 mA scaling",
+  "columns": [
+   "mA",
+   "% of span",
+   "Volts across 250 Ω"
+  ],
+  "rows": [
+   [
+    "4",
+    "0",
+    "1.0"
+   ],
+   [
+    "8",
+    "25",
+    "2.0"
+   ],
+   [
+    "12",
+    "50",
+    "3.0"
+   ],
+   [
+    "16",
+    "75",
+    "4.0"
+   ],
+   [
+    "20",
+    "100",
+    "5.0"
+   ],
+   [
+    "< 3.6",
+    "Fault (low)",
+    "—"
+   ],
+   [
+    "> 21",
+    "Fault (high)",
+    "—"
+   ]
+  ],
+  "source": "Linear scaling; fault levels per NAMUR NE 43",
+  "indicative": false,
+  "notes": "Value = min + (mA − 4)/16 × (max − min)."
+ }
+]

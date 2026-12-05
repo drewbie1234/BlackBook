@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1554 >>
+stream
+BT /F1 22 Tf 50 780 Td (SINUMERIK diagnostics manual \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 1: Alarm 207016: encoder supply fault \(placeholder\)) Tj ET
+BT /F1 11 Tf 50 680 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Check DRIVE-CLiQ cables and connectors - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Check 24 V supply to the Sensor Module - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Check DRIVE-CLiQ cables and connectors - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Check 24 V supply to the Sensor Module - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Check DRIVE-CLiQ cables and connectors - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Check 24 V supply to the Sensor Module - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 1 of 6) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1550 >>
+stream
+BT /F1 22 Tf 50 780 Td (SINUMERIK diagnostics manual \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 2: Alarm 25000: hardware fault active encoder \(placeholder\)) Tj ET
+BT /F1 11 Tf 50 680 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Check DRIVE-CLiQ cables and connectors - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Check 24 V supply to the Sensor Module - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Check DRIVE-CLiQ cables and connectors - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Check 24 V supply to the Sensor Module - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Check DRIVE-CLiQ cables and connectors - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Check 24 V supply to the Sensor Module - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Check DRIVE-CLiQ cables and connectors - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 2 of 6) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1510 >>
+stream
+BT /F1 22 Tf 50 780 Td (SINUMERIK diagnostics manual \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 3: Check DRIVE-CLiQ cables and connectors) Tj ET
+BT /F1 11 Tf 50 680 Td (Check DRIVE-CLiQ cables and connectors - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Check 24 V supply to the Sensor Module - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Check DRIVE-CLiQ cables and connectors - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Check 24 V supply to the Sensor Module - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Check DRIVE-CLiQ cables and connectors - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Check 24 V supply to the Sensor Module - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Check DRIVE-CLiQ cables and connectors - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Check 24 V supply to the Sensor Module - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 3 of 6) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1522 >>
+stream
+BT /F1 22 Tf 50 780 Td (SINUMERIK diagnostics manual \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 4: Check 24 V supply to the Sensor Module) Tj ET
+BT /F1 11 Tf 50 680 Td (Check 24 V supply to the Sensor Module - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Check DRIVE-CLiQ cables and connectors - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Check 24 V supply to the Sensor Module - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Check DRIVE-CLiQ cables and connectors - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Check 24 V supply to the Sensor Module - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Check DRIVE-CLiQ cables and connectors - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Check 24 V supply to the Sensor Module - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 4 of 6) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1554 >>
+stream
+BT /F1 22 Tf 50 780 Td (SINUMERIK diagnostics manual \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 5: Alarm 207016: encoder supply fault \(placeholder\)) Tj ET
+BT /F1 11 Tf 50 680 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Check DRIVE-CLiQ cables and connectors - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Check 24 V supply to the Sensor Module - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Check DRIVE-CLiQ cables and connectors - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Check 24 V supply to the Sensor Module - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Check DRIVE-CLiQ cables and connectors - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Check 24 V supply to the Sensor Module - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 5 of 6) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 1550 >>
+stream
+BT /F1 22 Tf 50 780 Td (SINUMERIK diagnostics manual \(DEMO\)) Tj ET
+BT /F1 11 Tf 50 755 Td (DEMO DOCUMENT - placeholder content for the Fix-it prototype, not a real manual) Tj ET
+BT /F1 16 Tf 50 710 Td (Section 6: Alarm 25000: hardware fault active encoder \(placeholder\)) Tj ET
+BT /F1 11 Tf 50 680 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 1) Tj ET
+BT /F1 11 Tf 50 658 Td (Check DRIVE-CLiQ cables and connectors - step 2) Tj ET
+BT /F1 11 Tf 50 636 Td (Check 24 V supply to the Sensor Module - step 3) Tj ET
+BT /F1 11 Tf 50 614 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 4) Tj ET
+BT /F1 11 Tf 50 592 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 5) Tj ET
+BT /F1 11 Tf 50 570 Td (Check DRIVE-CLiQ cables and connectors - step 6) Tj ET
+BT /F1 11 Tf 50 548 Td (Check 24 V supply to the Sensor Module - step 7) Tj ET
+BT /F1 11 Tf 50 526 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 8) Tj ET
+BT /F1 11 Tf 50 504 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 9) Tj ET
+BT /F1 11 Tf 50 482 Td (Check DRIVE-CLiQ cables and connectors - step 10) Tj ET
+BT /F1 11 Tf 50 460 Td (Check 24 V supply to the Sensor Module - step 11) Tj ET
+BT /F1 11 Tf 50 438 Td (Alarm 207016: encoder supply fault \(placeholder\) - step 12) Tj ET
+BT /F1 11 Tf 50 416 Td (Alarm 25000: hardware fault active encoder \(placeholder\) - step 13) Tj ET
+BT /F1 11 Tf 50 394 Td (Check DRIVE-CLiQ cables and connectors - step 14) Tj ET
+BT /F1 10 Tf 270 40 Td (Page 6 of 6) Tj ET
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000371 00000 n 
+0000001977 00000 n 
+0000002103 00000 n 
+0000003705 00000 n 
+0000003831 00000 n 
+0000005393 00000 n 
+0000005521 00000 n 
+0000007096 00000 n 
+0000007224 00000 n 
+0000008831 00000 n 
+0000008959 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+10562
+%%EOF

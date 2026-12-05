@@ -1,0 +1,62 @@
+[
+ {
+  "category": "Threads",
+  "file": "threads.json",
+  "count": 11
+ },
+ {
+  "category": "Fasteners",
+  "file": "fasteners.json",
+  "count": 10
+ },
+ {
+  "category": "Fits & finish",
+  "file": "fits_finish.json",
+  "count": 3
+ },
+ {
+  "category": "Materials",
+  "file": "materials.json",
+  "count": 3
+ },
+ {
+  "category": "Drills & conversions",
+  "file": "drills_conversions.json",
+  "count": 4
+ },
+ {
+  "category": "Machining",
+  "file": "machining.json",
+  "count": 4
+ },
+ {
+  "category": "Bearings & seals",
+  "file": "bearings_seals.json",
+  "count": 6
+ },
+ {
+  "category": "Power transmission",
+  "file": "power_transmission.json",
+  "count": 2
+ },
+ {
+  "category": "Electrical",
+  "file": "electrical.json",
+  "count": 14
+ },
+ {
+  "category": "Fluid power",
+  "file": "fluid_power.json",
+  "count": 6
+ },
+ {
+  "category": "Units & maths",
+  "file": "units_maths.json",
+  "count": 3
+ },
+ {
+  "category": "Drawing symbols",
+  "file": "drawing_symbols.json",
+  "count": 2
+ }
+]

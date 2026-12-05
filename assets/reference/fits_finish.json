@@ -1,0 +1,237 @@
+[
+ {
+  "id": "fits",
+  "category": "Fits & finish",
+  "title": "Common hole-basis fits",
+  "columns": [
+   "Fit",
+   "Type",
+   "Description"
+  ],
+  "rows": [
+   [
+    "H11/c11",
+    "Clearance",
+    "Loose running – wide tolerances, dirty conditions"
+   ],
+   [
+    "H9/d9",
+    "Clearance",
+    "Free running – large temperature changes"
+   ],
+   [
+    "H8/f7",
+    "Clearance",
+    "Close running – accurate location, moderate speed"
+   ],
+   [
+    "H7/g6",
+    "Clearance",
+    "Sliding – precise location, moves freely"
+   ],
+   [
+    "H7/h6",
+    "Clearance",
+    "Locational clearance – snug, can be assembled by hand"
+   ],
+   [
+    "H7/k6",
+    "Transition",
+    "Locational transition – accurate, light press"
+   ],
+   [
+    "H7/n6",
+    "Transition",
+    "Tighter transition – more accurate location"
+   ],
+   [
+    "H7/p6",
+    "Interference",
+    "Locational interference – rigid, no load transfer"
+   ],
+   [
+    "H7/s6",
+    "Interference",
+    "Medium drive – shrink or heavy press"
+   ],
+   [
+    "H7/u6",
+    "Interference",
+    "Force fit – high loads, shrink fit"
+   ]
+  ],
+  "source": "ISO 286-1 preferred fits; descriptions as commonly published (e.g. BS EN ISO 286, ANSI B4.2)",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "tolerances",
+  "category": "Fits & finish",
+  "title": "Tolerance limits (µm)",
+  "columns": [
+   "Size (mm)",
+   "H7 hole",
+   "h6 shaft",
+   "g6 shaft",
+   "f7 shaft",
+   "k6 shaft",
+   "p6 shaft"
+  ],
+  "rows": [
+   [
+    "3–6",
+    "+12/0",
+    "0/-8",
+    "-4/-12",
+    "-10/-22",
+    "+9/+1",
+    "+20/+12"
+   ],
+   [
+    "6–10",
+    "+15/0",
+    "0/-9",
+    "-5/-14",
+    "-13/-28",
+    "+10/+1",
+    "+24/+15"
+   ],
+   [
+    "10–18",
+    "+18/0",
+    "0/-11",
+    "-6/-17",
+    "-16/-34",
+    "+12/+1",
+    "+29/+18"
+   ],
+   [
+    "18–30",
+    "+21/0",
+    "0/-13",
+    "-7/-20",
+    "-20/-41",
+    "+15/+2",
+    "+35/+22"
+   ],
+   [
+    "30–50",
+    "+25/0",
+    "0/-16",
+    "-9/-25",
+    "-25/-50",
+    "+18/+2",
+    "+42/+26"
+   ],
+   [
+    "50–80",
+    "+30/0",
+    "0/-19",
+    "-10/-29",
+    "-30/-60",
+    "+21/+2",
+    "+51/+32"
+   ],
+   [
+    "80–120",
+    "+35/0",
+    "0/-22",
+    "-12/-34",
+    "-36/-71",
+    "+25/+3",
+    "+59/+37"
+   ]
+  ],
+  "source": "ISO 286-2 limit deviations (over/up to size)",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "surface_finish",
+  "category": "Fits & finish",
+  "title": "Surface finish: N grade, Ra",
+  "columns": [
+   "N grade",
+   "Ra (µm)",
+   "Ra (µin)",
+   "Typical process"
+  ],
+  "rows": [
+   [
+    "N1",
+    "0.025",
+    "1",
+    "Lapping, superfinish"
+   ],
+   [
+    "N2",
+    "0.05",
+    "2",
+    "Lapping"
+   ],
+   [
+    "N3",
+    "0.1",
+    "4",
+    "Lapping, honing"
+   ],
+   [
+    "N4",
+    "0.2",
+    "8",
+    "Fine grinding, honing"
+   ],
+   [
+    "N5",
+    "0.4",
+    "16",
+    "Grinding"
+   ],
+   [
+    "N6",
+    "0.8",
+    "32",
+    "Grinding, fine turning"
+   ],
+   [
+    "N7",
+    "1.6",
+    "63",
+    "Fine turning, reaming"
+   ],
+   [
+    "N8",
+    "3.2",
+    "125",
+    "Turning, milling"
+   ],
+   [
+    "N9",
+    "6.3",
+    "250",
+    "Milling, rough turning"
+   ],
+   [
+    "N10",
+    "12.5",
+    "500",
+    "Rough machining"
+   ],
+   [
+    "N11",
+    "25",
+    "1000",
+    "Sawing, rough"
+   ],
+   [
+    "N12",
+    "50",
+    "2000",
+    "Flame cut, cast"
+   ]
+  ],
+  "source": "ISO 1302 (N grades, withdrawn in the 2002 edition but still used); typical processes indicative",
+  "indicative": true,
+  "notes": ""
+ }
+]

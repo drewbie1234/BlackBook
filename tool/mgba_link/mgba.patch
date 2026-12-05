@@ -1,0 +1,19 @@
+Black Book changes to mGBA (MPL-2.0) for the link cable. Source of the shipped libmgba_libretro.so.
+Base: mGBA master as built for v2.19 (see docs/emulation.md), plus:
+
+--- a/src/platform/libretro/libretro.c
++++ b/src/platform/libretro/libretro.c
+@@ end of file @@
++
++#include "bb_link.inc"
+
+--- a/src/platform/libretro/link.T
++++ b/src/platform/libretro/link.T
+@@
+ {
+-   global: retro_*;
++   global: retro_*; bblink_*;
+    local: *;
+ };
+
+New file: src/platform/libretro/bb_link.inc (copy of tool/mgba_link/bb_link.inc, MPL-2.0 as part of mGBA).

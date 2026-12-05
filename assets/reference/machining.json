@@ -1,0 +1,207 @@
+[
+ {
+  "id": "cutting_speeds",
+  "category": "Machining",
+  "title": "Cutting speeds Vc (m/min)",
+  "columns": [
+   "Material",
+   "HSS",
+   "Carbide",
+   "Feed/tooth mm (carbide mill)"
+  ],
+  "rows": [
+   [
+    "Aluminium",
+    "60–100",
+    "200–600",
+    "0.05–0.20"
+   ],
+   [
+    "Brass",
+    "50–90",
+    "150–300",
+    "0.05–0.15"
+   ],
+   [
+    "Mild steel",
+    "25–35",
+    "150–250",
+    "0.05–0.15"
+   ],
+   [
+    "Alloy steel",
+    "15–25",
+    "100–180",
+    "0.04–0.12"
+   ],
+   [
+    "Stainless 304/316",
+    "10–20",
+    "80–150",
+    "0.03–0.10"
+   ],
+   [
+    "Cast iron",
+    "15–25",
+    "80–150",
+    "0.05–0.15"
+   ],
+   [
+    "Titanium alloy",
+    "6–10",
+    "40–70",
+    "0.03–0.08"
+   ],
+   [
+    "Inconel 718",
+    "4–8",
+    "20–40",
+    "0.02–0.06"
+   ],
+   [
+    "Plastics",
+    "50–100",
+    "150–300",
+    "0.05–0.20"
+   ]
+  ],
+  "source": "Typical starting values compiled from freely published tooling guidance",
+  "indicative": true,
+  "notes": "rpm = Vc×1000/(π×D). Always prefer the tool maker's data."
+ },
+ {
+  "id": "wheel_marking",
+  "category": "Machining",
+  "title": "Grinding wheel marking (ISO 525)",
+  "columns": [
+   "Position",
+   "Meaning",
+   "Examples"
+  ],
+  "rows": [
+   [
+    "1 (optional)",
+    "Maker's abrasive prefix",
+    "e.g. 38, 19"
+   ],
+   [
+    "2",
+    "Abrasive type",
+    "A aluminium oxide, WA white, C silicon carbide, B CBN, D diamond"
+   ],
+   [
+    "3",
+    "Grit size",
+    "8–24 coarse, 30–60 medium, 70–180 fine, 220+ very fine"
+   ],
+   [
+    "4",
+    "Grade (hardness)",
+    "A–H soft, I–P medium, Q–Z hard"
+   ],
+   [
+    "5",
+    "Structure",
+    "0 (dense) … 14+ (open)"
+   ],
+   [
+    "6",
+    "Bond",
+    "V vitrified, B resinoid, R rubber, E shellac, M metal"
+   ],
+   [
+    "7 (optional)",
+    "Maker's code",
+    ""
+   ],
+   [
+    "Example",
+    "A 60 K 5 V",
+    "Al oxide, 60 grit, medium-soft, medium structure, vitrified"
+   ]
+  ],
+  "source": "ISO 525 bonded abrasives marking",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "wheel_speed",
+  "category": "Machining",
+  "title": "Grinding wheel maximum speeds (typical)",
+  "columns": [
+   "Bond / use",
+   "Typical max peripheral speed (m/s)"
+  ],
+  "rows": [
+   [
+    "Vitrified, general",
+    "35"
+   ],
+   [
+    "Vitrified, high speed (marked)",
+    "45–63"
+   ],
+   [
+    "Resinoid cut-off",
+    "80"
+   ],
+   [
+    "Resinoid, grinding",
+    "50"
+   ]
+  ],
+  "source": "EN 12413 typical marked speeds; the speed marked on the wheel is the limit",
+  "indicative": true,
+  "notes": "Never exceed the speed marked on the wheel or blotter."
+ },
+ {
+  "id": "edm_basics",
+  "category": "Machining",
+  "title": "EDM basics",
+  "columns": [
+   "Topic",
+   "Guidance"
+  ],
+  "rows": [
+   [
+    "Process",
+    "Material removed by repeated sparks across a gap in a dielectric; workpiece must conduct."
+   ],
+   [
+    "Sinker EDM",
+    "Shaped electrode (graphite or copper) in oil dielectric."
+   ],
+   [
+    "Wire EDM",
+    "Brass or coated wire, deionised water dielectric."
+   ],
+   [
+    "Fast hole drilling",
+    "Rotating brass or copper tube electrode, high-pressure deionised water through the tube; used for turbine cooling holes."
+   ],
+   [
+    "Spark gap / overcut",
+    "Hole is larger than electrode by the gap each side (typically 0.01–0.1 mm, depends on settings)."
+   ],
+   [
+    "Electrode wear",
+    "Tube electrodes wear fast; allow for wear when setting depth."
+   ],
+   [
+    "Recast layer",
+    "Thin re-solidified layer on the cut surface; may need removal on critical parts."
+   ],
+   [
+    "Dielectric care",
+    "Watch conductivity/resin bed and filters; poor dielectric gives unstable cutting."
+   ],
+   [
+    "Safety",
+    "Fire risk with oil dielectric – keep oil level above the work; never leave unattended."
+   ]
+  ],
+  "source": "General process knowledge from freely published EDM guidance",
+  "indicative": true,
+  "notes": ""
+ }
+]

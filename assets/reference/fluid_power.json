@@ -1,0 +1,420 @@
+[
+ {
+  "id": "iso1219",
+  "category": "Fluid power",
+  "title": "ISO 1219 symbol meanings",
+  "columns": [
+   "Symbol",
+   "Meaning"
+  ],
+  "rows": [
+   [
+    "Circle with filled triangle out",
+    "Hydraulic pump (fixed)"
+   ],
+   [
+    "Circle with open triangle out",
+    "Compressor / pneumatic source"
+   ],
+   [
+    "Circle with triangle in",
+    "Motor"
+   ],
+   [
+    "Rectangle with piston line",
+    "Cylinder, single/double acting"
+   ],
+   [
+    "Squares side by side",
+    "Directional valve, one square per position"
+   ],
+   [
+    "Numbers e.g. 5/2",
+    "Ports / positions"
+   ],
+   [
+    "Zigzag spring",
+    "Spring return / centre"
+   ],
+   [
+    "Dashed line",
+    "Pilot or drain line"
+   ],
+   [
+    "Diamond",
+    "Filter, lubricator, cooler (by inner mark)"
+   ],
+   [
+    "Ball on seat",
+    "Check (non-return) valve"
+   ],
+   [
+    "Arrow through restriction",
+    "Adjustable flow control"
+   ],
+   [
+    "Open triangle",
+    "Pneumatic"
+   ],
+   [
+    "Filled triangle",
+    "Hydraulic"
+   ],
+   [
+    "Dot on line",
+    "Connection"
+   ],
+   [
+    "Gauge circle with arrow",
+    "Pressure gauge"
+   ],
+   [
+    "Lever/button/solenoid box",
+    "Actuation (manual, mechanical, solenoid)"
+   ]
+  ],
+  "source": "ISO 1219-1 symbol meanings (described, not reproduced)",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "port_threads",
+  "category": "Fluid power",
+  "title": "Common port threads",
+  "columns": [
+   "Port",
+   "Typical tube OD (pneumatic)",
+   "Notes"
+  ],
+  "rows": [
+   [
+    "M5",
+    "3–4 mm",
+    "Small valves, sensors"
+   ],
+   [
+    "G1/8",
+    "4–6 mm",
+    "Small cylinders, valves"
+   ],
+   [
+    "G1/4",
+    "6–8 mm",
+    "Common cylinder/valve ports"
+   ],
+   [
+    "G3/8",
+    "8–10 mm",
+    "Medium"
+   ],
+   [
+    "G1/2",
+    "12 mm",
+    "Large"
+   ],
+   [
+    "1/4 NPT",
+    "—",
+    "US equipment"
+   ],
+   [
+    "7/16-20 UNF (SAE -4)",
+    "—",
+    "Hydraulic ORB"
+   ],
+   [
+    "9/16-18 UNF (SAE -6)",
+    "—",
+    "Hydraulic ORB"
+   ]
+  ],
+  "source": "Typical practice from maker catalogues",
+  "indicative": true,
+  "notes": ""
+ },
+ {
+  "id": "tube_sizes",
+  "category": "Fluid power",
+  "title": "Pneumatic tube sizes",
+  "columns": [
+   "OD (mm)",
+   "ID mm (typical PU/nylon)",
+   "Max pressure bar (nylon, 20 °C, typical)"
+  ],
+  "rows": [
+   [
+    "4",
+    "2.5",
+    "~25"
+   ],
+   [
+    "6",
+    "4",
+    "~25"
+   ],
+   [
+    "8",
+    "6",
+    "~20"
+   ],
+   [
+    "10",
+    "8",
+    "~18"
+   ],
+   [
+    "12",
+    "9",
+    "~18"
+   ],
+   [
+    "16",
+    "12",
+    "~15"
+   ]
+  ],
+  "source": "Typical maker catalogue values",
+  "indicative": true,
+  "notes": "Pressure rating depends on material and temperature."
+ },
+ {
+  "id": "pressure_conv",
+  "category": "Fluid power",
+  "title": "Pressure conversions",
+  "columns": [
+   "bar",
+   "psi",
+   "kPa",
+   "MPa"
+  ],
+  "rows": [
+   [
+    "1",
+    "14.5",
+    "100",
+    "0.1"
+   ],
+   [
+    "2",
+    "29.0",
+    "200",
+    "0.2"
+   ],
+   [
+    "4",
+    "58.0",
+    "400",
+    "0.4"
+   ],
+   [
+    "6",
+    "87.0",
+    "600",
+    "0.6"
+   ],
+   [
+    "8",
+    "116.0",
+    "800",
+    "0.8"
+   ],
+   [
+    "10",
+    "145.0",
+    "1000",
+    "1.0"
+   ],
+   [
+    "16",
+    "232.1",
+    "1600",
+    "1.6"
+   ],
+   [
+    "25",
+    "362.6",
+    "2500",
+    "2.5"
+   ],
+   [
+    "50",
+    "725.2",
+    "5000",
+    "5.0"
+   ],
+   [
+    "100",
+    "1450.4",
+    "10000",
+    "10.0"
+   ],
+   [
+    "160",
+    "2320.6",
+    "16000",
+    "16.0"
+   ],
+   [
+    "200",
+    "2900.8",
+    "20000",
+    "20.0"
+   ],
+   [
+    "250",
+    "3625.9",
+    "25000",
+    "25.0"
+   ],
+   [
+    "350",
+    "5076.3",
+    "35000",
+    "35.0"
+   ]
+  ],
+  "source": "Exact: 1 bar = 100 kPa = 14.5038 psi",
+  "indicative": false,
+  "notes": ""
+ },
+ {
+  "id": "cyl_force",
+  "category": "Fluid power",
+  "title": "Pneumatic cylinder force at 6 bar (theoretical)",
+  "columns": [
+   "Bore (mm)",
+   "Rod (mm)",
+   "Extend (N)",
+   "Retract (N)"
+  ],
+  "rows": [
+   [
+    "10",
+    "4",
+    "47",
+    "40"
+   ],
+   [
+    "12",
+    "6",
+    "68",
+    "51"
+   ],
+   [
+    "16",
+    "6",
+    "121",
+    "104"
+   ],
+   [
+    "20",
+    "8",
+    "188",
+    "158"
+   ],
+   [
+    "25",
+    "10",
+    "295",
+    "247"
+   ],
+   [
+    "32",
+    "12",
+    "483",
+    "415"
+   ],
+   [
+    "40",
+    "16",
+    "754",
+    "633"
+   ],
+   [
+    "50",
+    "20",
+    "1178",
+    "990"
+   ],
+   [
+    "63",
+    "20",
+    "1870",
+    "1682"
+   ],
+   [
+    "80",
+    "25",
+    "3016",
+    "2721"
+   ],
+   [
+    "100",
+    "25",
+    "4712",
+    "4418"
+   ],
+   [
+    "125",
+    "32",
+    "7363",
+    "6881"
+   ]
+  ],
+  "source": "F = p × A (theoretical, no friction); rod sizes per ISO 15552 / ISO 6432 typical",
+  "indicative": false,
+  "notes": "Allow ~10–20 % for friction; size cylinders with margin."
+ },
+ {
+  "id": "hose_ratings",
+  "category": "Fluid power",
+  "title": "Hydraulic hose working pressure (typical)",
+  "columns": [
+   "DN",
+   "Inch",
+   "EN 853 1SN (bar)",
+   "EN 853 2SN (bar)"
+  ],
+  "rows": [
+   [
+    "6",
+    "1/4",
+    "225",
+    "400"
+   ],
+   [
+    "10",
+    "3/8",
+    "180",
+    "330"
+   ],
+   [
+    "12",
+    "1/2",
+    "160",
+    "275"
+   ],
+   [
+    "16",
+    "5/8",
+    "130",
+    "250"
+   ],
+   [
+    "19",
+    "3/4",
+    "105",
+    "215"
+   ],
+   [
+    "25",
+    "1",
+    "88",
+    "165"
+   ]
+  ],
+  "source": "EN 853 typical minimum working pressures as published by hose makers",
+  "indicative": true,
+  "notes": "Check the hose layline and fitting rating."
+ }
+]

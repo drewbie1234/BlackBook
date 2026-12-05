@@ -1,0 +1,24 @@
+PASS GB serial, 256 bytes each way, 0 ms one-way latency: 0.8 s, 0 bad, frames 18/46
+  GB core0: rtt 16 ms, transfers 256, timeouts 0, ahead 0
+  GB core1: rtt 16 ms, transfers 256, timeouts 0, ahead 2
+PASS GB serial, 256 bytes each way, 15 ms one-way latency: 8.6 s, 0 bad, frames 28/520
+  GB core0: rtt 32 ms, transfers 256, timeouts 0, ahead -2
+  GB core1: rtt 33 ms, transfers 256, timeouts 0, ahead -2
+PASS GB serial, 256 bytes each way, 40 ms one-way latency: 21.5 s, 0 bad, frames 48/1307
+  GB core0: rtt 91 ms, transfers 256, timeouts 0, ahead -2
+  GB core1: rtt 83 ms, transfers 256, timeouts 0, ahead -2
+PASS GBA multiplayer, 256 x 16-bit each way, 0 ms latency: 1.1 s, 0 bad, frames 30/65
+PASS GBA normal 32-bit, 64 words each way, 0 ms latency: 0 bad
+  GBA core0: rtt 17 ms, transfers 320, timeouts 0, ahead 3
+  GBA core1: rtt 9 ms, transfers 320, timeouts 0, ahead 0
+PASS GBA multiplayer, 256 x 16-bit each way, 15 ms latency: 10.7 s, 0 bad, frames 34/645
+PASS GBA normal 32-bit, 64 words each way, 15 ms latency: 0 bad
+  GBA core0: rtt 32 ms, transfers 320, timeouts 0, ahead 4
+  GBA core1: rtt 33 ms, transfers 320, timeouts 0, ahead -2
+PASS GBA multiplayer, 256 x 16-bit each way, 40 ms latency: 26.8 s, 0 bad, frames 46/1617
+PASS GBA normal 32-bit, 64 words each way, 40 ms latency: 0 bad
+  GBA core0: rtt 90 ms, transfers 320, timeouts 0, ahead -2
+  GBA core1: rtt 83 ms, transfers 320, timeouts 0, ahead -2
+PASS no partner: game keeps running (400 frames, 256 timeouts)
+ALL PASS
+EXIT 0
